@@ -10,6 +10,7 @@ baseline-rally/
     index.html
     style.css
     /js
+        scoring.js
         main.js
         physics.js
         ai.js
@@ -26,13 +27,12 @@ Chrome or Firefox is reccomended.
 
 ## Controls
 
-**Note:** The controls were edited by AI because I had some keybinds which were duplicates.
-
 Move - WASD or Arrow Keys
 Sprint - Hold Shift (Drains stamina)
-Flat Drive - Space or J
-Topspin - K or Z
-Slice - L or X
+Flat Drive - Space
+Topspin - J or Z
+Slice - K or X
+Lob - L or C
 Aim Left - Hold A or Left Arrow during shot
 Aim Right - Hold D / Right Arrow during shot
 Pause - Escape
