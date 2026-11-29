@@ -1,4 +1,4 @@
-*, *::before, *::after
+*, *::before, *::after {
     box-sizing: border-box;
     margin: 0;
     padding: 0;
@@ -7,27 +7,27 @@
 body {
     background: #0f172a;
     display: flex;
-    justify-content: center;
+    flex-direction: column;
+    justify-content: flex-start;
     align-items: center;
     min-height: 100vh;
     font-family: 'Courier New', Courier, monospace;
     color: #f1f5f9;
     overflow: hidden;
-    overflow: hidden;
     user-select: none;
 }
 
 #hud {
-    width 900px;
+    width: 900px;
     height: 48px;
     background: #0a1020;
-    border-bottom: 2px solid #1e240af;
+    border-bottom: 2px solid #1e40af;
     display: flex;
     align-items: center;
     padding: 0 24px;
     justify-content: space-between;
-    flex-shrink: 0l
-    letter-spacing 0.08em;
+    flex-shrink: 0;
+    letter-spacing: 0.08em;
 }
 
 #hud-left,
@@ -37,10 +37,17 @@ body {
     gap: 12px;
     font-size: 1rem;
     font-weight: bold;
-
 }
 
-#hud-player-label.
+#hud-player-score,
+#hud-ai-score {
+    color: #facc15;
+    font-size: 1.4rem;
+    min-width: 36px;
+    text-align: center;
+}
+
+#hud-player-label,
 #hud-ai-label {
     color: #94a3b8;
     font-size: 0.75rem;
@@ -65,7 +72,7 @@ body {
 }
 
 #hud-set-divider {
-    color: #475569
+    color: #475569;
 }
 
 #hud-serve-indicator {
@@ -141,7 +148,7 @@ body {
     font-size: 3.2rem;
     letter-spacing: 0.25em;
     color: #facc15;
-    text-shadow: 0 0 24px rgba(250, 204, 21 0.5);
+    text-shadow: 0 0 24px rgba(250, 204, 21, 0.5);
     margin-bottom: 8px;
 }
 
@@ -175,7 +182,7 @@ body {
     color: #f1f5f9;
 }
 
-.opt-btn:active {
+.opt-btn.active {
     background: #1e40af;
     border-color: #3b82f6;
     color: #f1f5f9;
